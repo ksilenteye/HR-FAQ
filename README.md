@@ -206,9 +206,3 @@ See [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md) for production deployment on Render
 | AI not responding smartly | Add `OPENAI_API_KEY` to `.env` and re-run seed |
 | Login fails | Run `python seed_data.py` again |
 | Port 8000 in use | Use `--port 8001` and update `VITE_API_URL` |
-
----
-
-## License
-
-MIT – Free for educational and commercial use.
